@@ -1,0 +1,166 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'Android';
+    src: url(../fontes/idroid.otf) format(opentype);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'BebasN';
+    src: url(../fontes/bebas_neue/BebasNeue-Regular.otf) format(opentype),
+    url(../fontes/bebas_neue/BebasNeue-Regular.ttf) format(truetype);
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    background-color: #00b8093f;
+}
+
+header {
+    background-image: linear-gradient(to top, #215223, #1B8520, #00B80A);
+    color: white;
+    padding: 20px;
+}
+
+header > p {
+    text-align: center;
+    font-weight: bold;
+    margin: 30px;
+    text-shadow: 
+        2px  2px 0px #000, 
+        -2px  2px 0px #000, 
+        2px -2px 0px #000, 
+        -2px -2px 0px #000;
+}
+
+header > h1 {
+    font: normal normal 3em  Android, Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 30px 0px;
+    text-shadow: 
+        2px  2px 0px #000, 
+        -2px  2px 0px #000, 
+        2px -2px 0px #000, 
+        -2px -2px 0px #000;
+}
+
+nav > a {
+    text-decoration: none;
+    text-align: left;
+    color: white;
+    margin: 5px;
+    border: 2px solid white;
+    padding: 3px;
+}
+
+nav > a:hover {
+    text-decoration: underline;
+    color: #01f00d;
+}
+
+nav > a:active {
+    color: yellow;
+}
+
+main {
+    background-color: white;
+    box-shadow: 0px 1px 10px 1px black;
+    margin: 0px 100px;
+    padding: 20px 20px 20px 20px;    
+    border-radius: 0px 0px 10px 10px;
+}
+
+article > h1 {
+    font-family: Android, Georgia, 'Times New Roman', Times, serif;
+    color:  #215223fd;
+    margin: 0px;
+}
+
+h2 {
+    font-family: Android, Georgia, 'Times New Roman', Times, serif;
+    color: #215223fd;
+    background-image: linear-gradient(to right, #21522367, #1b852069, #00b80910);
+    margin: 0px;
+}
+
+p {
+    text-align: justify;
+    text-indent: 20px;
+}
+
+p > strong {
+    color: #1B8520;
+}
+
+p > a {
+    font-weight: bolder;
+    color: #1B8520;
+    background-color: #00b8095b;
+}
+
+p > a::after {
+    content: "🔗";
+}
+
+p > a:active {
+    color: yellow;
+}
+
+aside {
+    background-color: #00d80b70;
+    border-radius: 10px;
+    box-shadow: 0px 1px 10px 1px black;
+}
+
+aside > h2 {
+    font-family: BebasN, Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 10px 20px;
+    background-color: #215223;
+    border-radius: 10px 10px 0px 0px;
+    text-shadow: 
+        2px  2px 0px #000, 
+        -2px  2px 0px #000, 
+        2px -2px 0px #000, 
+        -2px -2px 0px #000;
+}
+
+aside > p {
+    margin: 0px;
+    padding: 10px 20px;
+}
+
+aside > ul {
+    margin: 0px;
+}
+
+footer {
+    color: white;
+    background-color: #215223;
+    font-weight: normal;
+    margin: 20px 0px 0px 0px;
+    padding: 5px;
+}
+
+footer > p {
+    text-align: center;
+    margin: 0px;
+}
+
+footer > p > a {
+    color: white;
+    background-color: rgba(255, 255, 255, 0);
+    font-weight: 560;
+}
+
+footer > p > a:hover {
+    color: #01f00d;
+}
+
+footer > p > a::after {
+    content: none;
+}

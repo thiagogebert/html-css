@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        a {
+            color: yellowgreen;
+            text-decoration: none;
+        }
+
+        a:visited {
+            color: violet;
+        }
+
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: blue;
+        }
+
+        .especial {
+            background-color: rgba(0, 255, 255, 0.219);
+        }
+
+        .especial::before {
+            content: '⇒ ';
+        }
+
+        .especial::after {
+            content: ' ⇐';
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://www.roblox.com/pt/users/591693033/profile" class="especial" hreflang="pt-br" target="_blank" rel="external">Roblox TeGe</a></li>
+        <li><a href="https://www.roblox.com/pt/users/931282636/profile" class="especial" hreflang="pt-br" target="_blank" rel="external">Roblox Shankzin</a></li>
+        <li><a href="https://www.roblox.com/pt/games/2753915549/Blox-Fruits" hreflang="pt-br" target="_blank" rel="external">Blox Fruit</a></li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,219 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "Android";
+    src: url(../fontes/idroid.otf) format('opentype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "BebasNeue";
+    src: url(../fontes/bebas_neue/BebasNeue-Regular.otf) format('opentype'),
+    url(../fontes/bebas_neue/BebasNeue-Regular.ttf) format('truetype');
+    font-weight: normal;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+:root {
+    --cor0: #ebe5c5;
+    --cor1: #83e1ad;
+    --cor2: #3ddc84;
+    --cor3: #2fa866;
+    --cor4: #1a5c37;
+    --cor5: #063d1e;
+
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-destaque: BebasNeue, Arial, Verdana, Helvetica, sans-serif;
+    --fonte-android: Android, Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+    background-color: var(--cor0);
+    font-family: var(--fonte-padrao);
+}
+
+header {
+    background-image: linear-gradient(to top, var(--cor5), var(--cor4), var(--cor3), var(--cor2), var(--cor1));
+    min-height: 140px;
+}
+
+header > h1 {
+    color: var(--cor0);
+    font-family: var(--fonte-android);
+    text-align: center;
+    padding: 20px 0px 0px 0px;
+    text-shadow: 
+        2px  2px 0px #000, 
+        -2px  2px 0px #000, 
+        2px -2px 0px #000, 
+        -2px -2px 0px #000;
+}
+
+header > p {
+    color: var(--cor0);
+    font-family: var(--fonte-padrao);
+    text-align: center;
+    padding: 16px 0px 0px 0px;
+}
+
+nav {
+    box-shadow: 0px 8px 9px rgba(0, 0, 0, 0.253);
+    padding: 20px 0px 10px 16px;
+}
+
+nav > a {
+    color: var(--cor0);
+    font-family: var(--fonte-destaque);
+    border: 2px solid var(--cor0);
+    margin: 0px 10px 10px 0px;
+    padding: 2px 5px 2px 5px;
+    transition-duration: .5s;
+}
+
+main {
+    background-color: white;
+    max-width: 800px;
+    min-width: 320px;
+    margin: auto;
+    padding: 0px 0px 1px 0px;
+    border-radius: 0px 0px 20px 20px;
+    box-shadow: 0px 1px 10px 1px black;
+}
+
+h1 {
+    color:  var(--cor5);
+    font-family: var(--fonte-android);
+    padding: 16px 0px 0px 16px;
+}
+
+h2 {
+    color: var(--cor4);
+    background-image: linear-gradient(to right, #1a5c3793, #2fa86577, #3ddc8544, #83e1ad23);
+    font-family: var(--fonte-android);
+    margin: 16px;
+    padding: 0px 0px 0px 16px;
+}
+
+article > p {
+    font-family: var(--fonte-padrao);
+    text-align: justify;
+    text-indent: 16px;
+    line-height: 20px;
+    margin: 16px 0px 16px 0px;
+    padding: 0px 16px 0px 16px;
+}
+
+p > a {
+    color: var(--cor5);
+    background-color: #3ddc8556;
+    font-family: var(--fonte-destaque);
+    text-decoration: none;
+    padding: 0px 2px;
+}
+
+p > a::after {
+    content: " 🔗";
+}
+
+a:hover {
+    color: var(--cor2);
+}
+
+a:active {
+    color: var(--cor3);
+}
+
+
+strong {
+    color: var(--cor4);
+    font-family: var(--fonte-destaque);
+}
+
+img {
+    width: 100%;
+}
+
+.bugdroid {
+    margin: auto;
+    display: block;
+    max-width: 350px;
+}
+
+div.video {
+    background-color: var(--cor5);
+    margin: 0px 0px 30px 0px;
+    padding: 20px;
+    padding-bottom: 54%;
+    position: relative;
+}
+
+div.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+aside {
+    background-color: var(--cor2);
+    margin: 0px 36px 0px 36px;
+    padding: 0px 0px 16px 0px;
+    border-radius: 20px;
+    box-shadow: 0px 1px 10px 1px black;
+}
+
+aside > h2 {
+    color: var(--cor0);
+    background-color: var(--cor4);
+    font-family: var(--fonte-destaque);
+    text-align: center;
+    margin: 0px -1px;
+    padding: 6px;
+    border-radius: 20px 20px 0px 0px;
+}
+
+aside > p {
+    text-indent: 16px;
+    padding: 16px 16px 0px 16px;
+}
+
+aside > p > a:hover {
+    color: var(--cor3);
+}
+
+aside > p > a:active {
+    color: var(--cor4);
+}
+
+aside > ul {
+    margin: 20px 0px 0px 20px;
+    columns: 2;
+    list-style-position: inside;
+}
+
+footer {
+    background-color: var(--cor5);
+    margin: 16px 0px 0px 0px;
+    padding: 5px;
+}
+
+footer > p {
+    color: white;
+    font-family: var(--fonte-destaque);
+    text-align: center;
+}
+
+footer > p > a {
+    color: var(--cor0);
+    background-color: rgba(255, 255, 255, 0);
+    text-decoration: underline;
+}
+
+footer > p > a::after {
+    content: none;
+}
