@@ -1,6 +1,55 @@
 @charset "UTF-8";
 
-*{
+@font-face {
+    font-family: 'Stabillo';
+    src: url('fontes/stabillo/Stabillo\ Medium.ttf') format(TrueType);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paixao';
+    src: url('fontes/Passion_One/PassionOne-Regular.ttf') format(TrueType);
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
     margin: 0px;
     padding: 0px;
+}
+
+:root {
+    --fonte_padrao: Arial, Verdana, Tahoma, 'Trebuchet MS';
+    --fonte_conteudo: 'Stabillo', Arial, Verdana, Tahoma, 'Trebuchet MS';
+    --fotne_titulo: 'Paixao','Times New Roman', Georgia, Garamond;
+}
+
+body {
+    font-family: var(--fonte_padrao);
+}
+
+header {
+    background-color: black;
+    height: 200px;
+    margin: auto;
+}
+
+header > h1 {
+    color: white;
+    font-family: var(--fotne_titulo);
+    font-size: 7vw;
+    padding: 40px 0px 0px 0px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+header > p {
+    color: white;
+    text-align: center;
+}
+
+a {
+    color: white;
+    font-weight: bolder;
 }
